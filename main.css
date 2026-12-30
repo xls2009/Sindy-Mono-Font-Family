@@ -29,7 +29,10 @@ div.font-styles p {
     font-size: 1.5rem;
 }
 
-div.font-preview p {
-    margin: 0;
-    padding: 0;
+.type-tester {
+    font-size: 24px;
+    width: 100%;
+    height: 200px;
+    box-sizing: border-box;
+    resize: none;
 }
